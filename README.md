@@ -79,7 +79,7 @@ Précision au test (%, moyenne ± écart-type sur 3 graines).
 ## Utilisation
 
 1. Cloner le dépôt et ouvrir le notebook `neural-cde-missing-data.ipynb` (Jupyter, Colab ou VS Code).
-2. Installer les dépendances utilisées dans le notebook (PyTorch, NumPy, librosa ou équivalent pour les MFCC, etc.). *[À vérifier et à compléter d'après la première cellule du notebook.]*
+2. Installer les dépendances utilisées dans le notebook (PyTorch, NumPy, librosa ou équivalent pour les MFCC, etc.).
 3. Télécharger le jeu de données FSDD (voir le notebook pour le lien) et exécuter les cellules dans l'ordre.
 
 ## Transparence
